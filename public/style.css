@@ -53,18 +53,15 @@ body {
     text-align: center;
     background-color: #fff;
 }
-
 /* Estilos para a imagem do livro dentro do card */
 .livro-card img {
     width: 100%;
     height: 400px; /* Altura fixa para a área da capa */
     object-fit: cover; /* Garante que a imagem preencha o espaço sem distorcer */
 }
-
 .livro-card h3 {
     margin-top: 10px;
 }
-
 .livro-card p {
     color: #666;
 }
