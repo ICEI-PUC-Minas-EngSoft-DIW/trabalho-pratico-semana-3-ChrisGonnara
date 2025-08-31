@@ -8,17 +8,17 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Informações Gerais
 
-- Nome:
-- Matricula:
-- Proposta de projeto escolhida:
+- Nome: Christiano Gonçalves Araujo 
+- Matricula: 900008
+- Proposta de projeto escolhida: Uma página sobre resumo de livros
 - Breve descrição sobre seu projeto:
 
 
 ## Print do(s) wireframe(s) criado
 
-<<  COLOQUE A IMAGEM AQUI >>
+![esboço](public/img/esboço.png)
 
 
 ## Print da home-page criada
 
-<<  COLOQUE A IMAGEM AQUI >>
+![homepage](public/img/esboço.png)
