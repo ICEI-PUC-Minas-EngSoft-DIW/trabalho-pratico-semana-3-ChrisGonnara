@@ -21,4 +21,4 @@ Nessa atividade, você deverá montar a página inicial do projeto escolhido, a 
 
 ## Print da home-page criada
 
-![homepage](public/img/esboço.png)
+![homepage](public/img/homepage.png)
