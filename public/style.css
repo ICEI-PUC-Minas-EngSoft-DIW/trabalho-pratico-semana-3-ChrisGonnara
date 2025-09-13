@@ -43,6 +43,7 @@ body {
     justify-content: center;
     gap: 20px; /* Espaço entre os cards */
     padding: 40px 20px;
+    padding-top: 130px;
 }
 
 .livro-card {
